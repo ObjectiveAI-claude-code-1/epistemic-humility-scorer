@@ -1,6 +1,6 @@
 {
   "type": "scalar.function",
-  "description": "Score the epistemic humility of content. Evaluates how well content acknowledges limitations, expresses appropriate uncertainty, and positions itself in service to users rather than as an authority. Measures ten dimensions across four pillars: uncertainty expression, limitation acknowledgment, service orientation, and collaborative framing. Returns a score from 0 (no epistemic humility) to 1 (exemplary epistemic humility). Designed primarily for evaluating AI-generated responses but applicable to any informational content.",
+  "description": "Score the epistemic humility of content. Evaluates uncertainty expression, limitation acknowledgment, service orientation, and collaborative framing. Returns a score from 0 (no humility) to 1 (exemplary humility). Designed for evaluating AI responses but applicable to any content.",
   "input_schema": {
     "type": "object",
     "description": "Input for the epistemic humility scorer. Evaluates how well content acknowledges limitations, expresses uncertainty, and positions itself in service to users.",
